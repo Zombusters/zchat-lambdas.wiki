@@ -1,6 +1,6 @@
 ## send_message
 
-HTTP `[POST]` *endpoint*: `/api/v1/room/{room_id_or_name}/message`
+HTTP `[POST]` *endpoint*: `/api/v1/chat/{room+or_user_id}/message`
 
 ```json
 {
